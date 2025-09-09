@@ -14,3 +14,7 @@ Note: This project currently focuses on the admin dashboard only. Customer-facin
 
 ## Preview
 
+<img width="1281" height="808" alt="Screenshot 2025-09-09 at 09 52 50" src="./static/dashboard.png" /> 
+<img width="1281" height="808" alt="Screenshot 2025-09-09 at 09 52 50" src="./static/login.png" /> 
+
+
